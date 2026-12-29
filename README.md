@@ -4,13 +4,20 @@ A web application for listing, searching and managing properties for sale or ren
 
 > This is a fork of the [team repository](https://github.com/AhmetSerdarErol/RealEstate-Project-25), kept on my profile to present my role in the project.
 
-## My role: project coordination and analysis
+![Home page with property search](media/home-search.png)
 
-- Managed the Kanban process and kept the team's work organized on a Trello board
-- Prepared the use case diagrams
-- Contributed to the project documentation
+## My role: project manager
 
-The application code was written by my teammates.
+- Set up the Trello board, distributed the work and followed it from backlog to delivery
+- Prepared the feasibility report and the project plan
+- Wrote user stories and usage scenarios together with our system analyst
+- Contributed to the IEEE-style requirements document
+
+## How we worked
+
+The team tracked every task on a six-column Kanban board: Backlog, Analysis & Design, To Do, In Progress, Testing and Done. Cards were labeled as functional, non-functional, system or user requirements, or as documentation, and each had an owner.
+
+![Kanban board during development](media/kanban-board.png)
 
 ## Features
 
@@ -20,6 +27,8 @@ The application code was written by my teammates.
 - Role-based access for admins and agents
 - City, district and neighborhood import from a JSON file
 
+![Property details page](media/property-details.png)
+
 ## Tech stack
 
 | Area | Technologies |
@@ -27,7 +36,7 @@ The application code was written by my teammates.
 | Backend | C#, ASP.NET Core MVC (.NET 10), cookie authentication |
 | Data | SQL Server LocalDB, Entity Framework Core 10 |
 | Process | Kanban, Trello |
-| Analysis and documentation | UML (use case, sequence, class and state diagrams), IEEE standards |
+| Analysis and documentation | UML diagrams, user stories, IEEE-style requirements document |
 
 ## Getting started
 
